@@ -13,14 +13,14 @@ MQtt 메시지 폼
 - ":deviceId/ptz/y"
  현재pixel값 + 움직일 pixel값 (=10) Y값 변화
 
-":deviceId/ptz/delta"
+- ":deviceId/ptz/delta"
  
 
-":deviceId/ptz/bboxes"
+- ":deviceId/ptz/bboxes"
  
 
-":deviceId/obj/class"
+- ":deviceId/obj/class"
  bounding box의 name값. (ex. dog,cat,person)
 
-":deviceId/obj/prior"
+- ":deviceId/obj/prior"
  bounding box의 우선순위값. (ex. 1, 2)
