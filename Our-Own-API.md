@@ -9,10 +9,14 @@ MQtt 메시지 폼
 
 ":deviceId/ptz/y"
 
+
 ":deviceId/ptz/delta"
+
 
 ":deviceId/ptz/bboxes"
 
+
 ":deviceId/obj/type"
+
 
 ":deviceId/obj/prior"
