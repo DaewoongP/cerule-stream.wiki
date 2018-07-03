@@ -12,3 +12,5 @@ servo_duty = (1/20) * servo_angle + 3
 (servo_duty => 3 ~ 12) center is 7.5;
 
 pwm.ChangeDutyCycle(servo_duty)
+
+- [SG5010 데이터시트](http://www.geelmed.com/documents/products/producto_000000418DOC.pdf?d=1431189324)
