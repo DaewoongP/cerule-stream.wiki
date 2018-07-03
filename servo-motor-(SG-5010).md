@@ -1,6 +1,6 @@
-- red line => 5V
-- brown line => GND
-- orange line => PWM (GPIO 17 & GPIO 27)
+- red line => 5V (GPIO.2)
+- brown line => GND (GPIO.6)
+- orange line => PWM (BCM_pin 17 & 27) => (GPIO 11 & 13)
 
 GPIO.PWM(BCM, (frequency))
 
