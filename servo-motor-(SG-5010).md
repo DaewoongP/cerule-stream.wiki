@@ -9,6 +9,6 @@ duty_cycle = pulsewidth / period = pulsewidth * frequency
 (SG-5010 => Pulse Width: 600-2400 µs / Pulse cycle: 20 ms)
 
 servo_duty = (1/18) * servo_angle + 2
-(servo_duty => 2(or 3) ~ 12)
+(servo_duty => 2(or 3) ~ 12) center is 7.5;
 
 pwm.ChangeDutyCycle(servo_duty)
