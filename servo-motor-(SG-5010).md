@@ -36,10 +36,10 @@
     tilt.start(7.5)  *초기값
     pan.start(7.5)  *초기값
 
-    pwm.ChangeDutyCycle(servo_duty) - __서보모터 동작 구문__
+    pwm.ChangeDutyCycle(servo_duty) - **서보모터 동작 구문**
 ```
 
 ## servo_duty 계산법
-    - servo_duty = (1/20) * __servo_angle__ + 2 (식계산은 직접 노가다 하는 수밖에 없는것 같다.)
+    - servo_duty = (1/20) * **servo_angle** + 2 (식계산은 직접 노가다 하는 수밖에 없는것 같다.)
     - 따라서 servo_duty 는 최소2 에서 최대12의 값을 가질 수 있다.
         * servo_duty가 2에서 0° 12에서 180° (7.5에서 90°를 가진다.)
