@@ -1,6 +1,9 @@
 # SG-5010
 [데이터 시트](http://www.geelmed.com/documents/products/producto_000000418DOC.pdf?d=1431189324)
 
+**확인**
+`확인`
+
 # 하드웨어
 
 ## 펄스폭 및 주기
