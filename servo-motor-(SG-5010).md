@@ -15,7 +15,7 @@
     - 5V 기준 : 60도 이동 > 0.17초 가량
 
 # 코드
-- 기본적인 동작 코드는 (여기)[https://github.com/DaewoongP/dw/blob/master/device/servo.py]참조.
+- 기본적인 동작 코드는 [여기](https://github.com/DaewoongP/dw/blob/master/device/servo.py)참조.
 '''python
 import RPi.GPIO as GPIO  -GPIO 사용시 필요한 import
 GPIO.setmode(GPIO.BCM)
