@@ -157,7 +157,7 @@ def on_message(client, userdata, msg):
 하지만 **Publisher**가 **Retain Flag**가 설정된 메세지를 발행한 경우, 구독 직후 바로 메세지 수신이 가능하다.
 
 다음은 **publsiher**가 retain시 필요한 코드를 나타냅니다. 하지만 아직 **확인된 코드가 아니며**
-- [x] 코드 실행이 확인 될시 아래의 체크 박스에 체크가 활성화 됩니다.
+- [ ] 코드 실행이 확인 될시 아래의 체크 박스에 체크가 활성화 됩니다.
 ```
 client.publish(“encyclopedia/temperature”, str(temperature), qos=2, retained = True)
 ```
