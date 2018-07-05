@@ -20,7 +20,7 @@
     import RPi.GPIO as GPIO  - GPIO 사용시 필요한 모듈
     GPIO.setmode(GPIO.BCM)
     tiltPin = 17  - BCM 17번, (라즈베리파이 11번핀)
-    panPin = 27  - BCM 17번, (라즈베리파이 11번핀)  =>terminal에서 $gpio readall 참조
+    panPin = 27  - BCM 27번, (라즈베리파이 13번핀)  =>terminal에서 $gpio readall 참조
     SG_freq = 50  - 주파수 설정
 
     GPIO.setup(tiltPin, GPIO.OUT)  - tilt 출력핀으로 설정
