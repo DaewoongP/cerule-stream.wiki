@@ -16,7 +16,7 @@
 
 # 코드
 - 기본적인 동작 코드는 [여기](https://github.com/DaewoongP/dw/blob/master/device/servo.py)참조.
-'''python
+''' python
 import RPi.GPIO as GPIO  -GPIO 사용시 필요한 import
 GPIO.setmode(GPIO.BCM)
 tiltPin = 17  -BCM 17번, (라즈베리파이 11번핀)
