@@ -2,6 +2,7 @@
 IBM이 만든 **프로토콜**로서 현재는 **오픈소스**로 개발이 진행되고 있다.
 
 ## MQTT에 대한 기본적인 설명
+
 ### Broker, Publisher, Subscriber
 
 **MQTT**는 Publish/Subscribe 모델의 1 : N (1 대 다수) 통신을 할 수 있는 프로토콜이다.
@@ -16,6 +17,7 @@ IBM이 만든 **프로토콜**로서 현재는 **오픈소스**로 개발이 진
 각 클라이언트는 이주소를 통하여 서로 송수신한다.
 >클라이언트 = Subscriber, Publisher 를 통칭.
 
+
 ### MQTT 통신 구조
 1. **Broker**는 각 클라이언트가 접속 할때까지 대기한다.
 
@@ -28,6 +30,7 @@ IBM이 만든 **프로토콜**로서 현재는 **오픈소스**로 개발이 진
     그 토픽에 맞는 **Subscriber**들에게 **Broker**가 메세지를 전달한다.
 
 **같은 토픽에 구독자가 여러명 있을 경우에는 그 토픽을 구독한 모든 구독자에게 메세지를 전달한다.**
+
 
 ### Topic(토픽)
 토픽은 계층 구조로 되어 있다.
@@ -64,12 +67,15 @@ room2의 모든 센서(온도, 습도) 값
 ```
 이와 같이 **복수의 디바이스** 또는 **복수의 값들**을 통신할 수 있도록 지원한다.
 
+
 ### MQTT의 장점
 **MQTT**는 경량 프로토콜 이므로 **네트워크 대역폭이 좁고 신뢰성이 낮은 환경에서도 동작**하며,
 
 메세지 크기와 프로토콜 구조가 간단하여 디바이스 CPU 또는 메모리 등의 하드웨어 자원이 **한정적인 환경에서도 동작**한다.
 
 >한마디로 IoT에 딱 들어맞는 프로토콜이라고 할 수 있다.
+
+
 
 # mosquitto
 
@@ -83,6 +89,7 @@ room2의 모든 센서(온도, 습도) 값
 | 0, 1, 2 | 지원 | 지원 | 지원 |
 
 
+
 ## QoS(Quality of Service)
 
 네트워크 분야에서 **QoS**는 통신 회선의 품질 보증을 뜻한다.
@@ -93,6 +100,7 @@ QoS에는 세 가지 레벨이 존재 하고(0, 1, 2),
 
 **Publisher와 Broker**구간에서 주고 받는 **QoS** 보다,
 **Broker와 Subscriber**구간이 더 낮은 **QoS** 일경우, **Broker와 Subscriber**구간의 QoS는 지정된 값보다 떨어지게 된다.
+
 
 ### QoS 0
 **QoS 0** 는 **최대 1회** 전송이다.
@@ -109,12 +117,14 @@ QoS에는 세 가지 레벨이 존재 하고(0, 1, 2),
 
 >그리고, 코드에서 qos 설정을 따로 하지 않는다면 기본 default 값은 0으로 설정된다.
 
+
 ### QoS 1
 **QoS 1** 은 **최소 1회** 전송이다.
 
 **Publisher**에서 메세지를 **Broker**에게 보내면 **Broker**에서 응답 메세지를 전송한다.
 
 그 응답 메세지가 확인되지 않거나 문제가 발생하면, **Broker**는 이중으로 메세지를 수신, 송신하게 된다.
+
 
 ### QoS 2
 **QoS 2** 은 **정확하게 1회** 전송이다.
@@ -139,6 +149,7 @@ def on_message(client, userdata, msg):
     print(msg.topic + " " + str(msg.qos) + " " + str(msg.payload))
 ```
 
+
 ## Retain
 
 본래 **Subscriber**는 구독 후에 발행된 메세지만 수신 가능하다.
@@ -151,6 +162,8 @@ def on_message(client, userdata, msg):
 client.publish(“encyclopedia/temperature”, str(temperature), qos=2, retained = True)
 ```
 
+
+
 ## Will
 
 **Will**은 Broker의 I/O 에러 또는 네트워크 장애 들에 의해 예기치 않게 **Publisher와 Broker**의 연결이 끊기는 경우가 있다.
@@ -160,6 +173,8 @@ Will은 이때 **Broker가 Subscriber**에게 전송할 메세지를 정의하�
 연결에 문제가 있을때 **Broker**는 **Publisher**가 미리 정해놓은 메세지를 전송하게 된다.
 
 >Will 메세지는 Publisher가 DICONNECT 메세지를 사용하여 명시적으로 연결을 끊을 때는 전송되지 않는다.
+
+
 
 ## Clean session
 
