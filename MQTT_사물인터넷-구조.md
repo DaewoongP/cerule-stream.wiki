@@ -176,6 +176,27 @@ Will은 이때 **Broker가 Subscriber**에게 전송할 메세지를 정의하�
 
 >Will 메세지는 Publisher가 DICONNECT 메세지를 사용하여 명시적으로 연결을 끊을 때는 전송되지 않는다.
 
+다음은 미리 전송할 메세지를 **will**로 설정하는 코드이다.
+```python
+will_set(topic, payload=None, qos=0, retain=False)
+```
+
+
+## MQTT_client()
+
+**client()**코드에는 설정이 여러개가 있다.
+
+기본적인 코드 설정 :
+
+```python
+Client(client_id="", clean_session=True, userdata=None, protocol=MQTTv311, transport="tcp")
+```
+
+## client_id
+
+**client_id**는 위와같이 설정하지 않으면 **랜덤**으로 자동 생성된다.
+
+다른 아이디로 설정할 수 있으며 우선사항은 아니다.
 
 
 ## Clean session
@@ -191,3 +212,24 @@ Will은 이때 **Broker가 Subscriber**에게 전송할 메세지를 정의하�
 반대로 **Clean session** '1' 일경우, **Broker**는 유지하고 있던 클라이언트 정보를 깨끗이(clean) 파기한다.
 
 >접속 할때와 접속 끊길때 두 부분에서 모든 정보를 파기한다.
+
+
+## userdata
+
+**callback**시 userdata 매개변수로 전달되는 데이터이다.
+
+나중에 **user_data_set()** 함수로 변경될 수도 있다.
+
+
+## protocol
+
+말그대로 **mqtt의 protocol**을 설정하는 코드이다.
+
+**MQTTv31** 또는 **MQTTv311** 중 하나를 선택하여 적으면 된다.
+
+
+## transport
+
+**전송 프로토콜**을 지정하는 코드이다.
+
+"tcp"
