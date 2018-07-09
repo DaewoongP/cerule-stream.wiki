@@ -5,3 +5,9 @@
 [ffmpeg 하드웨어 가속화 플랫폼 별 정보](https://trac.ffmpeg.org/wiki/HWAccelIntro)
 
 [v4l2의 간단한 정의와 설치법](http://www.rasplay.org/?p=6257)
+
+[v4l2와 ffmpeg를 이용한 카메라 캡처](https://trac.ffmpeg.org/wiki/Capture/Webcam)
+
+ffmpeg와 v4l2가 제대로 구동하는지 확인하였다면 아래 명령어로 동영상을 찍고 플레이어로 확인
+ffmpeg -f v4l2 -framerate 30 -video_size 640x480 -i /dev/video0 output.mkv
+
