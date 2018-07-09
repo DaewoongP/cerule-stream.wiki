@@ -11,3 +11,6 @@
 ffmpeg와 v4l2가 제대로 구동하는지 확인하였다면 아래 명령어로 동영상을 찍고 플레이어로 확인
 ffmpeg -f v4l2 -framerate 30 -video_size 640x480 -i /dev/video0 output.mkv
 
+오류 해결 방법 
+[mmap : 디바이스 오류 해결방법](https://github.com/ccrisan/motioneye/issues/489)
+
