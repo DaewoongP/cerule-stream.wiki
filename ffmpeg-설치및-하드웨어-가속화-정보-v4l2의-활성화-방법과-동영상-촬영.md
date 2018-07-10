@@ -46,7 +46,13 @@
 **2014년 01월 07일 을 기준으로 라즈베리파이 재단에서 V4L2 드라이브를 펌웨어에 기본 탑재 되었다.**
 **단, 기본 장치드라이브만 커널 모듈에 포함이 되었을 뿐, uv4l 기능 활용을 위해선 어플리케이션 사용을 위해선 기존과 같이 소스리스트를 등록 해 주여야 만 한다.**
 
-1. 카메라 설정 활성화
-https://i1.wp.com/www.rasplay.org/wp-content/uploads/cam_1.jpg?zoom=1.440000057220459&resize=435%2C273
+1.**전용 카메라 장치 활성화**
+
+config 접속
+```
+sudo raspi-config
+```
+https://i1.wp.com/www.rasplay.org/wp-content/uploads/cam_1.jpg
+
 
 
