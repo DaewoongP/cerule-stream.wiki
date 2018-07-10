@@ -45,5 +45,9 @@ $ ffmpeg -f video4linux2 -i /dev/video0 -r 10 -f image2 camera%03d.jpg
 ffmpeg -f video4linux2 -i /dev/video0 -f flv out.flv
 ```
 
+**7.하드웨어 가속화**
+
+
+
 
 
