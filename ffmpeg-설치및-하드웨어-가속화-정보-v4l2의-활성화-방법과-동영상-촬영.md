@@ -52,7 +52,7 @@ config 접속
 ```
 sudo raspi-config
 ```
-
+![](https://i1.wp.com/www.rasplay.org/wp-content/uploads/cam_1.jpg)
 
 
 
