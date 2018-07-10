@@ -53,6 +53,17 @@ config 접속
 sudo raspi-config
 ```
 ![](https://i1.wp.com/www.rasplay.org/wp-content/uploads/cam_1.jpg)
+![](https://i0.wp.com/www.rasplay.org/wp-content/uploads/cam_2.jpg)
+![](https://i0.wp.com/www.rasplay.org/wp-content/uploads/cam_3.jpg)
+![](https://i0.wp.com/www.rasplay.org/wp-content/uploads/cam_4.jpg)
+2.v4l2 드라이버 활성화
+```
+$ sudo modprobe bcm2835-v4l2
 
+pi@openmake ~ $ ls /dev/video0
+/dev/video0
+```
+
+3. v4l2 인증키 설치
 
 
