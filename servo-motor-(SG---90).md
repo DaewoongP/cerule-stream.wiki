@@ -1,6 +1,6 @@
 - [ ] SG-90이 도착하여 코드 수정, 이 페이지 수정 하면 체크 표시.
 # SG-90
-[데이터 시트](http://www.geelmed.com/documents/products/producto_000000418DOC.pdf?d=1431189324)
+[데이터 시트](http://www.ee.ic.ac.uk/pcheung/teaching/DE1_EE/stores/sg90_datasheet.pdf)
 
 
 # 하드웨어
