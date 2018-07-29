@@ -1,1 +1,0 @@
-[DASH validator](http://www-itec.uni-klu.ac.at/dash/?page_id=605)
